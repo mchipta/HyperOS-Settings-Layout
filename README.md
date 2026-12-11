@@ -53,3 +53,7 @@ If you are signed in, the account card uses your own profile. The screenshot has
 ## Credits & source
 
 Based on [Remoparrot/iLayoutSettings](https://github.com/Remoparrot/iLayoutSettings). [Corresponding source and build instructions](source-1.0.zip) · [GPL-3.0](LICENSE) · [Third-party notices](NOTICE.md).
+
+## More modules
+
+[Home Indicator](https://github.com/mchipta/HyperOS-Home-Indicator) · [Gallery Memories](https://github.com/mchipta/Gallery-Memories) · **[Full module catalog](https://github.com/mchipta/HyperOS-Mod-Atlas)**
