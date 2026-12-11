@@ -1,39 +1,55 @@
-![HyperOS-Settings-Layout · 1.0](cover.svg)
+<p align="center"><img src="cover.svg" width="680" alt="HyperOS Settings Layout cover"></p>
 
-# HyperOS-Settings-Layout
+# HyperOS Settings Layout — iOS-style layout for Xiaomi Settings
 
-[Русский](#русский) · [English](#english) · **[Релиз / Release 1.0](https://github.com/mchipta/HyperOS-Settings-Layout/releases/tag/v1.0)** · [SHA-256](SHA256SUMS.txt)
+Adds a separate Xiaomi account card and floating search with a microphone. Keeps Xiaomi’s wording and icons. This build keeps account name sizing steady and restores spacing between the light and dark previews.
 
-## Русский
+[![GitHub stars](https://img.shields.io/github/stars/mchipta/HyperOS-Settings-Layout?style=flat&color=5c70d6)](https://github.com/mchipta/HyperOS-Settings-Layout/stargazers)
 
-> Компоновка в стиле iOS, но с привычными названиями и иконками Xiaomi.
+**[Download APK](https://github.com/mchipta/HyperOS-Settings-Layout/releases/latest)** · LSPosed · [All modules](https://github.com/mchipta/HyperOS-Mod-Atlas)
 
-Отдельная карточка аккаунта Xiaomi и плавающая строка поиска. В основе сборки фиксы скачущего размера имени и слипшихся превью светлой и тёмной тем.
+## Screenshots
 
-**Установка**
+<p align="center">
+  <img src="settings-home.webp" width="220" alt="Settings home and floating search">
+</p>
+<p align="center">Settings home and floating search</p>
 
-Установи APK, включи его в LSPosed и выбери только `com.android.settings`. После включения принудительно останови «Настройки» и открой их заново. Данные приложения очищать не надо.
+## Install & activate
 
-Целевая сборка: Redmi Note 14 Pro 4G, HyperOS Global 4.0.2.0. Другие сборки не подтверждены.
+1. Download the **APK** from [Release assets](https://github.com/mchipta/HyperOS-Settings-Layout/releases/latest) and install it as an Android app.
+2. In **LSPosed → Modules**, enable **HyperOS Settings Layout** and select only `com.android.settings`.
+3. Force-stop **Settings** and reopen it. Do not clear Settings data.
 
-Откат: Отключи этот модуль в LSPosed и перезапусти нужный процесс или телефон.
+If you are signed in, the account card uses your own profile. The screenshot has identifying details removed.
 
-Адаптация для Xiaomi: mchipta. Исходный проект: [Remoparrot/iLayoutSettings](https://github.com/Remoparrot/iLayoutSettings). [Исходный код и инструкция сборки](https://github.com/mchipta/HyperOS-Settings-Layout/blob/main/source-1.0.zip) · [GPL-3.0](https://github.com/mchipta/HyperOS-Settings-Layout/blob/main/LICENSE) · [Сведения о стороннем коде](https://github.com/mchipta/HyperOS-Settings-Layout/blob/main/NOTICE.md).
+## Compatibility & rollback
 
----
+**Target:** Redmi Note 14 Pro 4G, HyperOS Global 4.0.2.0. Other builds are not confirmed.
 
-## English
+**Rollback:** Disable this module in LSPosed, force-stop Settings and reopen it.
 
-> An iOS-style layout with Xiaomi’s own names and icons.
+<details>
+<summary><strong>Русская версия</strong></summary>
 
-Includes the separate Xiaomi account card and the floating search pill. The latest base keeps the profile name size stable and restores the original gap between light and dark previews.
+**Компоновка настроек в стиле iOS.** Добавляет отдельную карточку аккаунта Xiaomi и плавающий поиск с микрофоном. Названия и иконки остаются от Xiaomi. Размер имени не скачет, между превью светлой и тёмной тем есть отступ.
 
-**Installation**
+**Установка и активация**
 
-Install the APK, enable it in LSPosed, and select only `com.android.settings`. Force-stop Settings after enabling the module and reopen it. Do not clear Settings data.
+1. Скачай **APK** из [Assets релиза](https://github.com/mchipta/HyperOS-Settings-Layout/releases/latest) и установи как обычное приложение.
+2. Открой **LSPosed → Модули**, включи **HyperOS Settings Layout** и отметь только `com.android.settings`.
+3. Принудительно останови приложение **Настройки** и открой его заново. Данные не очищай.
 
-Target: Redmi Note 14 Pro 4G, HyperOS Global 4.0.2.0. Other builds are not confirmed.
+После входа карточка показывает твой профиль Xiaomi. Личные данные на скриншоте скрыты.
 
-Rollback: Disable this module in LSPosed and restart the affected process or reboot.
+**Совместимость.** Redmi Note 14 Pro 4G, HyperOS Global 4.0.2.0. На других сборках совместимость не подтверждена.
 
-Xiaomi edition: mchipta. Upstream: [Remoparrot/iLayoutSettings](https://github.com/Remoparrot/iLayoutSettings). [Corresponding source and build instructions](https://github.com/mchipta/HyperOS-Settings-Layout/blob/main/source-1.0.zip) · [GPL-3.0](https://github.com/mchipta/HyperOS-Settings-Layout/blob/main/LICENSE) · [Third-party notices](https://github.com/mchipta/HyperOS-Settings-Layout/blob/main/NOTICE.md).
+**Откат.** Отключи модуль в LSPosed, останови «Настройки» и открой их снова.
+
+</details>
+
+[Changelog](CHANGELOG.md) · [SHA-256 checksums](SHA256SUMS.txt)
+
+## Credits & source
+
+Based on [Remoparrot/iLayoutSettings](https://github.com/Remoparrot/iLayoutSettings). [Corresponding source and build instructions](source-1.0.zip) · [GPL-3.0](LICENSE) · [Third-party notices](NOTICE.md).
