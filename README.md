@@ -1,6 +1,10 @@
+# HyperOS Settings Layout — iOS-style layout for Xiaomi Settings
+
+**[English](#english) · [Русская версия](#русская-версия)**
+
 <p align="center"><img src="cover.svg" width="680" alt="HyperOS Settings Layout cover"></p>
 
-# HyperOS Settings Layout — iOS-style layout for Xiaomi Settings
+## English
 
 Adds a separate Xiaomi account card and floating search with a microphone. Keeps Xiaomi’s wording and icons. This build keeps account name sizing steady and restores spacing between the light and dark previews.
 
@@ -29,8 +33,9 @@ If you are signed in, the account card uses your own profile. The screenshot has
 
 **Rollback:** Disable this module in LSPosed, force-stop Settings and reopen it.
 
-<details>
-<summary><strong>Русская версия</strong></summary>
+---
+
+## Русская версия
 
 **Компоновка настроек в стиле iOS.** Добавляет отдельную карточку аккаунта Xiaomi и плавающий поиск с микрофоном. Названия и иконки остаются от Xiaomi. Размер имени не скачет, между превью светлой и тёмной тем есть отступ.
 
@@ -45,8 +50,6 @@ If you are signed in, the account card uses your own profile. The screenshot has
 **Совместимость.** Redmi Note 14 Pro 4G, HyperOS Global 4.0.2.0. На других сборках совместимость не подтверждена.
 
 **Откат.** Отключи модуль в LSPosed, останови «Настройки» и открой их снова.
-
-</details>
 
 [Changelog](CHANGELOG.md) · [SHA-256 checksums](SHA256SUMS.txt)
 
