@@ -12,7 +12,7 @@ Adds a separate Xiaomi account card and floating search with a microphone. Keeps
 
 [![GitHub stars](https://img.shields.io/github/stars/mchipta/HyperOS-Settings-Layout?style=flat&color=5c70d6)](https://github.com/mchipta/HyperOS-Settings-Layout/stargazers)
 
-**[Download APK](https://github.com/mchipta/HyperOS-Settings-Layout/releases/latest)** · LSPosed · [All modules](https://github.com/mchipta/HyperOS-Mod-Atlas)
+**[Download APK](https://github.com/mchipta/HyperOS-Mod-Atlas/releases/tag/ru-2026.12.13)** · LSPosed · [All modules](https://github.com/mchipta/HyperOS-Mod-Atlas)
 
 ## Screenshots
 
@@ -23,7 +23,7 @@ Adds a separate Xiaomi account card and floating search with a microphone. Keeps
 
 ## Install & activate
 
-1. Download the **APK** from [Release assets](https://github.com/mchipta/HyperOS-Settings-Layout/releases/latest) and install it as an Android app.
+1. Download the **APK** from [Release assets](https://github.com/mchipta/HyperOS-Mod-Atlas/releases/tag/ru-2026.12.13) and install it as an Android app.
 2. In **LSPosed → Modules**, enable **HyperOS Settings Layout** and select only `com.android.settings`.
 3. Force-stop **Settings** and reopen it. Do not clear Settings data.
 
@@ -41,7 +41,7 @@ If you are signed in, the account card uses your own profile. The screenshot has
 
 **Установка и активация**
 
-1. Скачай **APK** из [Assets релиза](https://github.com/mchipta/HyperOS-Settings-Layout/releases/latest) и установи как обычное приложение.
+1. Скачай **APK** из [Assets релиза](https://github.com/mchipta/HyperOS-Mod-Atlas/releases/tag/ru-2026.12.13) и установи как обычное приложение.
 2. Открой **LSPosed → Модули**, включи **HyperOS Settings Layout** и отметь только `com.android.settings`.
 3. Принудительно останови приложение **Настройки** и открой его заново. Данные не очищай.
 
