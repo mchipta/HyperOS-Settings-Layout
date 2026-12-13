@@ -1,7 +1,5 @@
 # HyperOS Settings Layout — iOS-style layout for Xiaomi Settings
 
-**Tested on / Проверялось на:** Redmi Note 14 Pro 4G, HyperOS Global `OS4.0.2.0.XOFMIXM`.
-
 [![Telegram channel — HyperOS Lab](https://img.shields.io/badge/Telegram-Channel-229ED9?style=flat-square&logo=telegram&logoColor=white)](https://t.me/hyperoslab_mods) [![Telegram chat — HyperOS Lab Chat](https://img.shields.io/badge/Telegram-Chat-167DB0?style=flat-square&logo=telegram&logoColor=white)](https://t.me/hyperoslab_chat)
 
 **[English](#english) · [Русская версия](#русская-версия)**
@@ -31,9 +29,7 @@ Adds a separate Xiaomi account card and floating search with a microphone. Keeps
 
 If you are signed in, the account card uses your own profile. The screenshot has identifying details removed.
 
-## Compatibility & rollback
-
-**Target:** Redmi Note 14 Pro 4G, HyperOS Global 4.0.2.0. Other builds are not confirmed.
+## Rollback
 
 **Rollback:** Disable this module in LSPosed, force-stop Settings and reopen it.
 
@@ -51,8 +47,6 @@ If you are signed in, the account card uses your own profile. The screenshot has
 
 После входа карточка показывает твой профиль Xiaomi. Личные данные на скриншоте скрыты.
 
-**Совместимость.** Redmi Note 14 Pro 4G, HyperOS Global 4.0.2.0. На других сборках совместимость не подтверждена.
-
 **Откат.** Отключи модуль в LSPosed, останови «Настройки» и открой их снова.
 
 [Changelog](CHANGELOG.md) · [SHA-256 checksums](SHA256SUMS.txt)
@@ -64,3 +58,5 @@ Based on [Remoparrot/iLayoutSettings](https://github.com/Remoparrot/iLayoutSetti
 ## More modules
 
 [Home Indicator](https://github.com/mchipta/HyperOS-Home-Indicator) · [Gallery Memories](https://github.com/mchipta/Gallery-Memories) · **[Full module catalog](https://github.com/mchipta/HyperOS-Mod-Atlas)**
+
+**Tested on / Проверялось на:** Redmi Note 14 Pro 4G, HyperOS Global `OS4.0.2.0.XOFMIXM`.
