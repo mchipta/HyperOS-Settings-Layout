@@ -4,7 +4,7 @@
 
 **[English](#english) · [Русская версия](#русская-версия)**
 
-<p align="center"><img src="cover.svg" width="680" alt="HyperOS Settings Layout cover"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/mchipta/HyperOS-Lab/main/covers/settings-layout.jpg" width="680" alt="HyperOS Settings Layout cover"></p>
 
 ## English
 
@@ -12,7 +12,7 @@ Adds a separate Xiaomi account card and floating search with a microphone. Keeps
 
 [![GitHub stars](https://img.shields.io/github/stars/mchipta/HyperOS-Settings-Layout?style=flat&color=5c70d6)](https://github.com/mchipta/HyperOS-Settings-Layout/stargazers)
 
-**[Download APK](https://github.com/mchipta/HyperOS-Mod-Atlas/releases/tag/ru-2026.12.13)** · LSPosed · [All modules](https://github.com/mchipta/HyperOS-Mod-Atlas)
+**[Download APK](https://github.com/mchipta/HyperOS-Lab/releases/tag/ru-2026.12.13)** · LSPosed · [All modules](https://github.com/mchipta/HyperOS-Lab)
 
 ## Screenshots
 
@@ -23,7 +23,7 @@ Adds a separate Xiaomi account card and floating search with a microphone. Keeps
 
 ## Install & activate
 
-1. Download the **APK** from [Release assets](https://github.com/mchipta/HyperOS-Mod-Atlas/releases/tag/ru-2026.12.13) and install it as an Android app.
+1. Download the **APK** from [Release assets](https://github.com/mchipta/HyperOS-Lab/releases/tag/ru-2026.12.13) and install it as an Android app.
 2. In **LSPosed → Modules**, enable **HyperOS Settings Layout** and select only `com.android.settings`.
 3. Force-stop **Settings** and reopen it. Do not clear Settings data.
 
@@ -41,7 +41,7 @@ If you are signed in, the account card uses your own profile. The screenshot has
 
 **Установка и активация**
 
-1. Скачай **APK** из [Assets релиза](https://github.com/mchipta/HyperOS-Mod-Atlas/releases/tag/ru-2026.12.13) и установи как обычное приложение.
+1. Скачай **APK** из [Assets релиза](https://github.com/mchipta/HyperOS-Lab/releases/tag/ru-2026.12.13) и установи как обычное приложение.
 2. Открой **LSPosed → Модули**, включи **HyperOS Settings Layout** и отметь только `com.android.settings`.
 3. Принудительно останови приложение **Настройки** и открой его заново. Данные не очищай.
 
@@ -57,6 +57,6 @@ Based on [Remoparrot/iLayoutSettings](https://github.com/Remoparrot/iLayoutSetti
 
 ## More modules
 
-[Home Indicator](https://github.com/mchipta/HyperOS-Home-Indicator) · [Gallery Memories](https://github.com/mchipta/Gallery-Memories) · **[Full module catalog](https://github.com/mchipta/HyperOS-Mod-Atlas)**
+[Home Indicator](https://github.com/mchipta/HyperOS-Home-Indicator) · [Gallery Memories](https://github.com/mchipta/Gallery-Memories) · **[Full module catalog](https://github.com/mchipta/HyperOS-Lab)**
 
 **Tested on / Проверялось на:** Redmi Note 14 Pro 4G, HyperOS Global `OS4.0.2.0.XOFMIXM`.
